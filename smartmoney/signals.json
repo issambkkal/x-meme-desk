@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-30T11:24+03:00",
+  "generated": "2026-11-30T11:44+03:00",
   "window_hours": 6.0,
-  "sol_usd": 71.37,
+  "sol_usd": 71.47,
   "signals": [
     {
       "mint": "EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump",
@@ -10,21 +10,21 @@
       "wallets": 2,
       "core_wallets": 2,
       "score": 4,
-      "smart_buy_usd": 387.3,
+      "smart_buy_usd": 387.84,
       "first_buy": "2026-11-30T03:35:09+00:00",
-      "avg_entry_usd": 3.2785022445747205e-05,
-      "price_usd": 4.432e-05,
-      "change_since_entry_pct": 35.2,
-      "liquidity_usd": 15312.49,
-      "market_cap": 44258,
-      "pair_age_h": 50.4,
-      "volume_24h": 160732.49,
-      "change_1h": 6.59,
+      "avg_entry_usd": 3.283095914526485e-05,
+      "price_usd": 4.086e-05,
+      "change_since_entry_pct": 24.5,
+      "liquidity_usd": 14650.27,
+      "market_cap": 40806,
+      "pair_age_h": 50.8,
+      "volume_24h": 159340.35,
+      "change_1h": -12.55,
       "top10_pct": null,
       "red_flags": [
-        "thin liquidity ($15,312)",
-        "micro cap ($44,258)",
-        "2 tracked wallet(s) already selling"
+        "thin liquidity ($14,650)",
+        "micro cap ($40,806)",
+        "3 tracked wallet(s) already selling"
       ],
       "dexscreener": "https://dexscreener.com/solana/8yy1cwhtwyqsmncj1v6hthafsbpzpuzwb9fwhrpl5x1f",
       "bubblemaps": "https://app.bubblemaps.io/sol/token/EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump"
