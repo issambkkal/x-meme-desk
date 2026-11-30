@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-30T09:29+03:00",
+  "generated": "2026-11-30T09:44+03:00",
   "window_hours": 6.0,
-  "sol_usd": 71.75,
+  "sol_usd": 71.96,
   "signals": [
     {
       "mint": "EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump",
@@ -10,49 +10,24 @@
       "wallets": 3,
       "core_wallets": 2,
       "score": 5,
-      "smart_buy_usd": 450.5,
+      "smart_buy_usd": 451.82,
       "first_buy": "2026-11-30T02:07:52+00:00",
-      "avg_entry_usd": 3.504026438253116e-05,
-      "price_usd": 3.996e-05,
-      "change_since_entry_pct": 14.0,
-      "liquidity_usd": 14485.39,
-      "market_cap": 39910,
-      "pair_age_h": 48.5,
-      "volume_24h": 168330.19,
-      "change_1h": -0.8,
+      "avg_entry_usd": 3.514282125389466e-05,
+      "price_usd": 3.858e-05,
+      "change_since_entry_pct": 9.8,
+      "liquidity_usd": 14234.35,
+      "market_cap": 38532,
+      "pair_age_h": 48.7,
+      "volume_24h": 167890.05,
+      "change_1h": -1.82,
       "top10_pct": null,
       "red_flags": [
-        "thin liquidity ($14,485)",
-        "micro cap ($39,910)",
+        "thin liquidity ($14,234)",
+        "micro cap ($38,532)",
         "2 tracked wallet(s) already selling"
       ],
       "dexscreener": "https://dexscreener.com/solana/8yy1cwhtwyqsmncj1v6hthafsbpzpuzwb9fwhrpl5x1f",
       "bubblemaps": "https://app.bubblemaps.io/sol/token/EjdrRG2si1FQ3Bme5g6WSYNHJDrsKUrbGB4Z5xaopump"
-    },
-    {
-      "mint": "FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump",
-      "symbol": "SOLBRO",
-      "name": "Sol Bro",
-      "wallets": 2,
-      "core_wallets": 0,
-      "score": 2,
-      "smart_buy_usd": 579.66,
-      "first_buy": "2026-11-30T00:29:09+00:00",
-      "avg_entry_usd": 9.462751828369668e-05,
-      "price_usd": 6.393e-05,
-      "change_since_entry_pct": -32.4,
-      "liquidity_usd": 19044.91,
-      "market_cap": 63938,
-      "pair_age_h": 9.9,
-      "volume_24h": 1755396.64,
-      "change_1h": 2.62,
-      "top10_pct": null,
-      "red_flags": [
-        "thin liquidity ($19,045)",
-        "2 tracked wallet(s) already selling"
-      ],
-      "dexscreener": "https://dexscreener.com/solana/apacfmgwzyfwtbykfwlc28fghxkzfht54lvuctbkktac",
-      "bubblemaps": "https://app.bubblemaps.io/sol/token/FsptCEtQKEefuPXt78Pe7L2xXLdeB2YuCeiJxWh3pump"
     }
   ]
 }
