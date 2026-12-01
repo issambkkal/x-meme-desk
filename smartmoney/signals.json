@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01T13:37+03:00",
+  "generated": "2026-12-01T13:57+03:00",
   "window_hours": 6.0,
-  "sol_usd": 73.35,
+  "sol_usd": 73.51,
   "signals": [
     {
       "mint": "Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj",
@@ -10,21 +10,21 @@
       "wallets": 2,
       "core_wallets": 1,
       "score": 3,
-      "smart_buy_usd": 624.68,
+      "smart_buy_usd": 626.05,
       "first_buy": "2026-12-01T09:55:35+00:00",
-      "avg_entry_usd": 3.4343467402221385e-05,
-      "price_usd": 5.973e-05,
-      "change_since_entry_pct": 73.9,
-      "liquidity_usd": 16687.58,
-      "market_cap": 59615,
-      "pair_age_h": 0.7,
-      "volume_24h": 186436.96,
-      "change_1h": 99.16,
+      "avg_entry_usd": 3.441838157787722e-05,
+      "price_usd": 7.968e-05,
+      "change_since_entry_pct": 131.5,
+      "liquidity_usd": 19946.18,
+      "market_cap": 79528,
+      "pair_age_h": 1.0,
+      "volume_24h": 230135.21,
+      "change_1h": 138,
       "top10_pct": null,
       "red_flags": [
-        "thin liquidity ($16,688)",
-        "pair younger than 1h",
-        "1 tracked wallet(s) already selling"
+        "thin liquidity ($19,946)",
+        "already +131.5% above smart entries (late)",
+        "2 tracked wallet(s) already selling"
       ],
       "dexscreener": "https://dexscreener.com/solana/2z8t9y3yqeyjzgr793vldj2hws4acqdb9znkhzy6gjxb",
       "bubblemaps": "https://app.bubblemaps.io/sol/token/Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj"
