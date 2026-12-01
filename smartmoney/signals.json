@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-01T14:37+03:00",
+  "generated": "2026-12-01T14:58+03:00",
   "window_hours": 6.0,
-  "sol_usd": 73.63,
+  "sol_usd": 73.69,
   "signals": [
     {
       "mint": "Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj",
@@ -10,24 +10,51 @@
       "wallets": 2,
       "core_wallets": 1,
       "score": 3,
-      "smart_buy_usd": 627.07,
+      "smart_buy_usd": 627.58,
       "first_buy": "2026-12-01T09:55:35+00:00",
-      "avg_entry_usd": 3.447456720961909e-05,
-      "price_usd": 3.691e-05,
-      "change_since_entry_pct": 7.1,
-      "liquidity_usd": 13019.38,
-      "market_cap": 36845,
-      "pair_age_h": 1.7,
-      "volume_24h": 273540.4,
-      "change_1h": -30.62,
+      "avg_entry_usd": 3.4502660025490035e-05,
+      "price_usd": 1.553e-05,
+      "change_since_entry_pct": -55.0,
+      "liquidity_usd": 7985.36,
+      "market_cap": 15505,
+      "pair_age_h": 2.0,
+      "volume_24h": 290870.34,
+      "change_1h": -73.79,
       "top10_pct": null,
       "red_flags": [
-        "thin liquidity ($13,019)",
-        "micro cap ($36,845)",
+        "thin liquidity ($7,985)",
+        "micro cap ($15,505)",
         "2 tracked wallet(s) already selling"
       ],
       "dexscreener": "https://dexscreener.com/solana/2z8t9y3yqeyjzgr793vldj2hws4acqdb9znkhzy6gjxb",
       "bubblemaps": "https://app.bubblemaps.io/sol/token/Lifevsrw34jtXdyzrZjqZvCKrMJjo68XFWwzwMdxyEj"
+    },
+    {
+      "mint": "DzduF3Qy9n4LeiUaG26AExzspr6vmLh8rvVURQAnpump",
+      "symbol": "DIEGO",
+      "name": "Cloned Tasmanian Tiger",
+      "wallets": 2,
+      "core_wallets": 0,
+      "score": 2,
+      "smart_buy_usd": 837.18,
+      "first_buy": "2026-12-01T10:55:47+00:00",
+      "avg_entry_usd": 7.762933873800922e-06,
+      "price_usd": 4.926e-06,
+      "change_since_entry_pct": -36.5,
+      "liquidity_usd": 0.96,
+      "market_cap": 4927,
+      "pair_age_h": 0.8,
+      "volume_24h": 0.27,
+      "change_1h": -55.53,
+      "top10_pct": null,
+      "red_flags": [
+        "thin liquidity ($1)",
+        "pair younger than 1h",
+        "micro cap ($4,927)",
+        "2 tracked wallet(s) already selling"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/5prxxju7zxvw7nhhdmfvcxnlfw94rddteecoa5fk5huz",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/DzduF3Qy9n4LeiUaG26AExzspr6vmLh8rvVURQAnpump"
     }
   ]
 }
