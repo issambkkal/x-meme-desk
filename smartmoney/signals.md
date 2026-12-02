@@ -1,13 +1,13 @@
-# Smart-money signals — 2026-12-02 15:00 Doha
+# Smart-money signals — 2026-12-02 15:20 Doha
 
-Window: last 6h · 83 buys and 99 sells by tracked wallets · SOL ≈ $72
+Window: last 6h · 88 buys and 103 sells by tracked wallets · SOL ≈ $73
 
 Research only, not financial advice. Convergence = 2+ tracked wallets bought the same token (core wallets count double). Always check red flags and the Bubblemaps link before anything.
 
 ## KET — score 3 (2 wallets, 1 core)
 - Mint: `9Pfync3ejPC9eHqVzq3nYQJAhyhjqpnB9UsaSfLxpump`
 - Smart money in: $577 since 2026-12-02 09:49 UTC
-- Avg smart entry $0.00112172 → now $0.001197 (6.7% since entry)
-- Liquidity $114,929 · MC $1,197,834 · age 3563.8h · 24h vol $84,582 · 1h -1.86% · top-10 None%
+- Avg smart entry $0.00112265 → now $0.00122 (8.7% since entry)
+- Liquidity $115,996 · MC $1,220,682 · age 3564.2h · 24h vol $84,781 · 1h 0.45% · top-10 None%
 - Red flags: none found by the script
 - https://dexscreener.com/solana/fex8csknxfaxaprqqarkgchyamvfwdg28sfmbxxgkngx · https://app.bubblemaps.io/sol/token/9Pfync3ejPC9eHqVzq3nYQJAhyhjqpnB9UsaSfLxpump
