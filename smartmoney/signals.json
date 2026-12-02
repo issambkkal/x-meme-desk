@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T08:18+03:00",
+  "generated": "2026-12-02T08:30+03:00",
   "window_hours": 6.0,
-  "sol_usd": 72.55,
+  "sol_usd": 72.59,
   "signals": [
     {
       "mint": "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump",
@@ -10,48 +10,22 @@
       "wallets": 2,
       "core_wallets": 1,
       "score": 3,
-      "smart_buy_usd": 1533.37,
+      "smart_buy_usd": 1534.21,
       "first_buy": "2026-12-01T23:44:30+00:00",
-      "avg_entry_usd": 0.00026571058902061207,
-      "price_usd": 0.0002591,
-      "change_since_entry_pct": -2.5,
-      "liquidity_usd": 41015.81,
-      "market_cap": 258672,
-      "pair_age_h": 127.9,
-      "volume_24h": 339489.58,
-      "change_1h": 11.51,
+      "avg_entry_usd": 0.00026585708693323544,
+      "price_usd": 0.0002596,
+      "change_since_entry_pct": -2.4,
+      "liquidity_usd": 41015.06,
+      "market_cap": 259134,
+      "pair_age_h": 128.1,
+      "volume_24h": 340723.99,
+      "change_1h": 5.5,
       "top10_pct": null,
       "red_flags": [
         "1 tracked wallet(s) already selling"
       ],
       "dexscreener": "https://dexscreener.com/solana/6h2yptq4caxcujmyr6b6mkdmlqtzulkzuh25at4thrbz",
       "bubblemaps": "https://app.bubblemaps.io/sol/token/63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump"
-    },
-    {
-      "mint": "CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp",
-      "symbol": "BUFFETT",
-      "name": "Warren Buffett",
-      "wallets": 2,
-      "core_wallets": 0,
-      "score": 2,
-      "smart_buy_usd": 665.36,
-      "first_buy": "2026-12-01T23:20:11+00:00",
-      "avg_entry_usd": 9.525159344946746e-05,
-      "price_usd": 2.611e-06,
-      "change_since_entry_pct": -97.3,
-      "liquidity_usd": 3769.65,
-      "market_cap": 2611,
-      "pair_age_h": 6.0,
-      "volume_24h": 243459.29,
-      "change_1h": -3.37,
-      "top10_pct": null,
-      "red_flags": [
-        "thin liquidity ($3,770)",
-        "micro cap ($2,611)",
-        "2 tracked wallet(s) already selling"
-      ],
-      "dexscreener": "https://dexscreener.com/solana/39cy421msxvouapr4nzmfneuegvgstx3q2jmajxj3mdw",
-      "bubblemaps": "https://app.bubblemaps.io/sol/token/CJNiLiFzig6KWWVCFCBdDjUJDDzJqZWEx9u4D2BMxuPp"
     }
   ]
 }
