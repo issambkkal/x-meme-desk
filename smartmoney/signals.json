@@ -1,31 +1,6 @@
 {
-  "generated": "2026-12-02T08:30+03:00",
+  "generated": "2026-12-02T08:49+03:00",
   "window_hours": 6.0,
-  "sol_usd": 72.59,
-  "signals": [
-    {
-      "mint": "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump",
-      "symbol": "DEXDATA",
-      "name": "DexData.org",
-      "wallets": 2,
-      "core_wallets": 1,
-      "score": 3,
-      "smart_buy_usd": 1534.21,
-      "first_buy": "2026-12-01T23:44:30+00:00",
-      "avg_entry_usd": 0.00026585708693323544,
-      "price_usd": 0.0002596,
-      "change_since_entry_pct": -2.4,
-      "liquidity_usd": 41015.06,
-      "market_cap": 259134,
-      "pair_age_h": 128.1,
-      "volume_24h": 340723.99,
-      "change_1h": 5.5,
-      "top10_pct": null,
-      "red_flags": [
-        "1 tracked wallet(s) already selling"
-      ],
-      "dexscreener": "https://dexscreener.com/solana/6h2yptq4caxcujmyr6b6mkdmlqtzulkzuh25at4thrbz",
-      "bubblemaps": "https://app.bubblemaps.io/sol/token/63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump"
-    }
-  ]
+  "sol_usd": 72.36,
+  "signals": []
 }
