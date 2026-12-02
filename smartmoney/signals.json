@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-02T16:40+03:00",
+  "generated": "2026-12-02T17:01+03:00",
   "window_hours": 6.0,
-  "sol_usd": 72.35,
+  "sol_usd": 72.46,
   "signals": [
     {
       "mint": "9Pfync3ejPC9eHqVzq3nYQJAhyhjqpnB9UsaSfLxpump",
@@ -10,22 +10,49 @@
       "wallets": 2,
       "core_wallets": 1,
       "score": 3,
-      "smart_buy_usd": 575.72,
+      "smart_buy_usd": 576.59,
       "first_buy": "2026-12-02T09:49:02+00:00",
-      "avg_entry_usd": 0.0011194031089217771,
-      "price_usd": 0.00117,
-      "change_since_entry_pct": 4.5,
-      "liquidity_usd": 113363.34,
-      "market_cap": 1170868,
-      "pair_age_h": 3565.5,
-      "volume_24h": 86014.82,
-      "change_1h": -2.15,
+      "avg_entry_usd": 0.0011211050348648509,
+      "price_usd": 0.00118,
+      "change_since_entry_pct": 5.3,
+      "liquidity_usd": 113952.32,
+      "market_cap": 1180920,
+      "pair_age_h": 3565.9,
+      "volume_24h": 85992.48,
+      "change_1h": 2.12,
       "top10_pct": null,
       "red_flags": [
         "1 tracked wallet(s) already selling"
       ],
       "dexscreener": "https://dexscreener.com/solana/fex8csknxfaxaprqqarkgchyamvfwdg28sfmbxxgkngx",
       "bubblemaps": "https://app.bubblemaps.io/sol/token/9Pfync3ejPC9eHqVzq3nYQJAhyhjqpnB9UsaSfLxpump"
+    },
+    {
+      "mint": "J5WZ83BdxSRzFRR7u4Qg6TvjsJD583NRThPKQvT9PhwG",
+      "symbol": "Blueberry",
+      "name": "Blueberry",
+      "wallets": 2,
+      "core_wallets": 1,
+      "score": 3,
+      "smart_buy_usd": 933.83,
+      "first_buy": "2026-12-02T13:58:07+00:00",
+      "avg_entry_usd": 3.73489374620467e-05,
+      "price_usd": 4.752e-05,
+      "change_since_entry_pct": 27.2,
+      "liquidity_usd": 17425.64,
+      "market_cap": 47527,
+      "pair_age_h": 0.0,
+      "volume_24h": 27743.54,
+      "change_1h": 5.81,
+      "top10_pct": null,
+      "red_flags": [
+        "thin liquidity ($17,426)",
+        "pair younger than 1h",
+        "micro cap ($47,527)",
+        "2 tracked wallet(s) already selling"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/dlzghyze1f7brkfadzz5uxehqxqt6nk4urkzpvdgg8pz",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/J5WZ83BdxSRzFRR7u4Qg6TvjsJD583NRThPKQvT9PhwG"
     }
   ]
 }
