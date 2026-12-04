@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-04T03:25+03:00",
+  "generated": "2026-12-04T03:45+03:00",
   "window_hours": 6.0,
-  "sol_usd": 69.11,
+  "sol_usd": 69.38,
   "signals": [
     {
       "mint": "AUpmNmDVaBs5LZSef978pMwLmWSDXXjcxH23cC9kpump",
@@ -10,16 +10,16 @@
       "wallets": 2,
       "core_wallets": 1,
       "score": 3,
-      "smart_buy_usd": 626.12,
+      "smart_buy_usd": 628.57,
       "first_buy": "2026-12-03T20:55:07+00:00",
-      "avg_entry_usd": 0.00023118549951515907,
-      "price_usd": 0.0002088,
-      "change_since_entry_pct": -9.7,
-      "liquidity_usd": 32796.31,
-      "market_cap": 208832,
-      "pair_age_h": 30.1,
-      "volume_24h": 534534.83,
-      "change_1h": 13.62,
+      "avg_entry_usd": 0.00023208869854379592,
+      "price_usd": 0.0001998,
+      "change_since_entry_pct": -13.9,
+      "liquidity_usd": 32090.97,
+      "market_cap": 199829,
+      "pair_age_h": 30.5,
+      "volume_24h": 533451.47,
+      "change_1h": -11.26,
       "top10_pct": null,
       "red_flags": [
         "1 tracked wallet(s) already selling"
