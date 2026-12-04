@@ -1,33 +1,6 @@
 {
-  "generated": "2026-12-04T11:47+03:00",
+  "generated": "2026-12-04T12:06+03:00",
   "window_hours": 6.0,
-  "sol_usd": 66.58,
-  "signals": [
-    {
-      "mint": "G9UUj2zSddRYzmQ98i9thLdXkDmxRTaGuXXAAQsEpump",
-      "symbol": "MOOHAN",
-      "name": "\u0e2b\u0e21\u0e39\u0e2b\u0e31\u0e19",
-      "wallets": 2,
-      "core_wallets": 1,
-      "score": 3,
-      "smart_buy_usd": 653.17,
-      "first_buy": "2026-12-04T02:56:23+00:00",
-      "avg_entry_usd": 4.4432386018842966e-05,
-      "price_usd": 1.927e-06,
-      "change_since_entry_pct": -95.7,
-      "liquidity_usd": 2040.39,
-      "market_cap": 1889,
-      "pair_age_h": 603.9,
-      "volume_24h": 85157.3,
-      "change_1h": -11.44,
-      "top10_pct": null,
-      "red_flags": [
-        "thin liquidity ($2,040)",
-        "micro cap ($1,889)",
-        "2 tracked wallet(s) already selling"
-      ],
-      "dexscreener": "https://dexscreener.com/solana/havatlnrkent3zad9nhfvlszcsd8akp9naxrb5xdx7m6",
-      "bubblemaps": "https://app.bubblemaps.io/sol/token/G9UUj2zSddRYzmQ98i9thLdXkDmxRTaGuXXAAQsEpump"
-    }
-  ]
+  "sol_usd": 67.036,
+  "signals": []
 }
