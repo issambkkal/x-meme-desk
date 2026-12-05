@@ -1,21 +1,29 @@
-# Smart-money signals — 2026-12-05 16:59 Doha
+# Smart-money signals — 2026-12-05 17:20 Doha
 
-Window: last 6h · 148 buys and 95 sells by tracked wallets · SOL ≈ $55
+Window: last 6h · 167 buys and 114 sells by tracked wallets · SOL ≈ $56
 
 Research only, not financial advice. Convergence = 2+ tracked wallets bought the same token (core wallets count double). Always check red flags and the Bubblemaps link before anything.
 
 ## 988 — score 3 (2 wallets, 1 core)
 - Mint: `HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump`
-- Smart money in: $692 since 2026-12-05 12:54 UTC
-- Avg smart entry $0.00003946 → now $0.00009574 (142.6% since entry)
-- Liquidity $19,309 · MC $95,745 · age 1.2h · 24h vol $372,013 · 1h 56.79% · top-10 None%
-- Red flags: thin liquidity ($19,309), already +142.6% above smart entries (late), 2 tracked wallet(s) already selling
+- Smart money in: $705 since 2026-12-05 12:54 UTC
+- Avg smart entry $0.00004019 → now $0.0000732 (82.1% since entry)
+- Liquidity $17,105 · MC $73,201 · age 1.6h · 24h vol $425,478 · 1h 91.76% · top-10 None%
+- Red flags: thin liquidity ($17,105), 2 tracked wallet(s) already selling
 - https://dexscreener.com/solana/9gqgt2axgbcfzcaa7uikpcrbfgcusb4stssbabxgcia5 · https://app.bubblemaps.io/sol/token/HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump
+
+## HOPE — score 3 (3 wallets, 0 core)
+- Mint: `GoJw2uq8hwAMKgEEyjq9obz56T6N7tLgb4QNRQbPpump`
+- Smart money in: $317 since 2026-12-05 14:07 UTC
+- Avg smart entry $0.00001492 → now $0.00000249 (-83.3% since entry)
+- Liquidity ? · MC $2,488 · age 0.2h · 24h vol $20,559 · 1h -29.02% · top-10 None%
+- Red flags: still on a launch bonding curve (no pool liquidity yet), pair younger than 1h, micro cap ($2,488), 3 tracked wallet(s) already selling
+- https://dexscreener.com/solana/87y59ef1uneete3jbkc1cydq64y5xsnvwaxn9w4mvk8s · https://app.bubblemaps.io/sol/token/GoJw2uq8hwAMKgEEyjq9obz56T6N7tLgb4QNRQbPpump
 
 ## Braincancer — score 2 (2 wallets, 0 core)
 - Mint: `GczAtTqtUb77mLsbrD8zbQT1SRwuVeWKErJCQUDFcCn6`
-- Smart money in: $322 since 2026-12-05 12:47 UTC
-- Avg smart entry $0.00000715 → now $0.00000375 (-47.5% since entry)
-- Liquidity ? · MC $3,750 · age 1.2h · 24h vol $74,944 · 1h -42.8% · top-10 None%
-- Red flags: still on a launch bonding curve (no pool liquidity yet), micro cap ($3,750), 2 tracked wallet(s) already selling
+- Smart money in: $328 since 2026-12-05 12:47 UTC
+- Avg smart entry $0.00000728 → now $0.00000422 (-42.1% since entry)
+- Liquidity ? · MC $4,216 · age 1.6h · 24h vol $77,099 · 1h -48.75% · top-10 None%
+- Red flags: still on a launch bonding curve (no pool liquidity yet), micro cap ($4,216), 2 tracked wallet(s) already selling
 - https://dexscreener.com/solana/hb2bbcfkdnmgqaqdxjgmureagn1tpzgknkmrqrejdgrw · https://app.bubblemaps.io/sol/token/GczAtTqtUb77mLsbrD8zbQT1SRwuVeWKErJCQUDFcCn6
