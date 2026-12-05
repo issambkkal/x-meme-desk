@@ -1,21 +1,13 @@
-# Smart-money signals — 2026-12-05 23:30 Doha
+# Smart-money signals — 2026-12-05 23:52 Doha
 
-Window: last 6h · 84 buys and 89 sells by tracked wallets · SOL ≈ $56
+Window: last 6h · 72 buys and 85 sells by tracked wallets · SOL ≈ $56
 
 Research only, not financial advice. Convergence = 2+ tracked wallets bought the same token (core wallets count double). Always check red flags and the Bubblemaps link before anything.
 
 ## ANANTA — score 3 (2 wallets, 1 core)
 - Mint: `CM4cFGCYbhHv8vYHD6A9toPHnk875cr74MN8FVoipump`
-- Smart money in: $322 since 2026-12-05 17:12 UTC
-- Avg smart entry $0.00004536 → now $0.00003717 (-18.1% since entry)
-- Liquidity $11,253 · MC $37,174 · age 16.4h · 24h vol $65,311 · 1h 4.96% · top-10 None%
-- Red flags: thin liquidity ($11,253), micro cap ($37,174), 2 tracked wallet(s) already selling
+- Smart money in: $321 since 2026-12-05 17:12 UTC
+- Avg smart entry $0.00004523 → now $0.00003438 (-24.0% since entry)
+- Liquidity $10,765 · MC $34,381 · age 16.8h · 24h vol $65,650 · 1h -11.44% · top-10 None%
+- Red flags: thin liquidity ($10,765), micro cap ($34,381), 2 tracked wallet(s) already selling
 - https://dexscreener.com/solana/77nuh3vzjqgvruvhgg8me7cng7snacsp2t9du3tptxyh · https://app.bubblemaps.io/sol/token/CM4cFGCYbhHv8vYHD6A9toPHnk875cr74MN8FVoipump
-
-## HEDGE — score 2 (2 wallets, 0 core)
-- Mint: `7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM`
-- Smart money in: $592 since 2026-12-05 14:43 UTC
-- Avg smart entry $0.000026 → now $0.00000622 (-76.1% since entry)
-- Liquidity ? · MC $6,225 · age 5.9h · 24h vol $186,613 · 1h -29.24% · top-10 None%
-- Red flags: still on a launch bonding curve (no pool liquidity yet), micro cap ($6,225), 2 tracked wallet(s) already selling
-- https://dexscreener.com/solana/md6c5blkqpe6gqknpgssb84wsvdbe6qbcss865kppts · https://app.bubblemaps.io/sol/token/7xjxNgbmnwqZEH7QTvmBUYBSraiBC23NesXdebHs7QyM
