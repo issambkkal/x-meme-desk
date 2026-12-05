@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-05T16:18+03:00",
+  "generated": "2026-12-05T16:39+03:00",
   "window_hours": 6.0,
-  "sol_usd": 53.96,
+  "sol_usd": 54.027,
   "signals": [
     {
       "mint": "YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump",
@@ -10,23 +10,76 @@
       "wallets": 2,
       "core_wallets": 1,
       "score": 3,
-      "smart_buy_usd": 990.22,
-      "first_buy": "2026-12-05T07:32:47+00:00",
-      "avg_entry_usd": 6.066152276874966e-05,
-      "price_usd": 0.0001745,
-      "change_since_entry_pct": 187.7,
-      "liquidity_usd": 33225.4,
-      "market_cap": 174577,
-      "pair_age_h": 5.6,
-      "volume_24h": 1078223.35,
-      "change_1h": -10.8,
+      "smart_buy_usd": 800.19,
+      "first_buy": "2026-12-05T07:41:36+00:00",
+      "avg_entry_usd": 8.205391326453391e-05,
+      "price_usd": 0.0001482,
+      "change_since_entry_pct": 80.6,
+      "liquidity_usd": 30537.3,
+      "market_cap": 148280,
+      "pair_age_h": 6.0,
+      "volume_24h": 1102913.2,
+      "change_1h": -20.52,
       "top10_pct": null,
       "red_flags": [
-        "already +187.7% above smart entries (late)",
         "2 tracked wallet(s) already selling"
       ],
       "dexscreener": "https://dexscreener.com/solana/f1vsxqafunk22jcctsmf6fybggwpdwdyvxnvtwrlc9ue",
       "bubblemaps": "https://app.bubblemaps.io/sol/token/YdfJ52zyyGg4wXsDwKQmr1qxQubhYcoJPHs8XAPpump"
+    },
+    {
+      "mint": "HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump",
+      "symbol": "988",
+      "name": "Never Kill Yourself",
+      "wallets": 2,
+      "core_wallets": 1,
+      "score": 3,
+      "smart_buy_usd": 677.58,
+      "first_buy": "2026-12-05T12:54:23+00:00",
+      "avg_entry_usd": 3.8614383666437406e-05,
+      "price_usd": 7.954e-05,
+      "change_since_entry_pct": 106.0,
+      "liquidity_usd": 17223.78,
+      "market_cap": 79549,
+      "pair_age_h": 0.9,
+      "volume_24h": 305974.49,
+      "change_1h": 247,
+      "top10_pct": null,
+      "red_flags": [
+        "thin liquidity ($17,224)",
+        "pair younger than 1h",
+        "already +106.0% above smart entries (late)",
+        "2 tracked wallet(s) already selling"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/9gqgt2axgbcfzcaa7uikpcrbfgcusb4stssbabxgcia5",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/HnGWZF8in9circBtgVmULYpWzUEmomsRrYGURKjupump"
+    },
+    {
+      "mint": "GczAtTqtUb77mLsbrD8zbQT1SRwuVeWKErJCQUDFcCn6",
+      "symbol": "Braincancer",
+      "name": "The Brain Cancer Fund",
+      "wallets": 2,
+      "core_wallets": 0,
+      "score": 2,
+      "smart_buy_usd": 315.08,
+      "first_buy": "2026-12-05T12:47:35+00:00",
+      "avg_entry_usd": 6.99535472127934e-06,
+      "price_usd": 1e-05,
+      "change_since_entry_pct": 43.0,
+      "liquidity_usd": null,
+      "market_cap": 10005.57,
+      "pair_age_h": 0.9,
+      "volume_24h": 64838.58,
+      "change_1h": 469,
+      "top10_pct": null,
+      "red_flags": [
+        "still on a launch bonding curve (no pool liquidity yet)",
+        "pair younger than 1h",
+        "micro cap ($10,006)",
+        "2 tracked wallet(s) already selling"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/hb2bbcfkdnmgqaqdxjgmureagn1tpzgknkmrqrejdgrw",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/GczAtTqtUb77mLsbrD8zbQT1SRwuVeWKErJCQUDFcCn6"
     }
   ]
 }
