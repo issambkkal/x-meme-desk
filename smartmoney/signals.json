@@ -1,33 +1,8 @@
 {
-  "generated": "2026-12-06T12:11+03:00",
+  "generated": "2026-12-06T12:31+03:00",
   "window_hours": 6.0,
-  "sol_usd": 58.96,
+  "sol_usd": 58.87,
   "signals": [
-    {
-      "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
-      "symbol": "HKR",
-      "name": "HOKORI",
-      "wallets": 3,
-      "core_wallets": 2,
-      "score": 5,
-      "smart_buy_usd": 1227.36,
-      "first_buy": "2026-12-06T03:26:57+00:00",
-      "avg_entry_usd": 0.00011303543557470528,
-      "price_usd": 0.0002142,
-      "change_since_entry_pct": 89.5,
-      "liquidity_usd": 29947.81,
-      "market_cap": 182594,
-      "pair_age_h": 710.2,
-      "volume_24h": 406341.25,
-      "change_1h": 0.09,
-      "top10_pct": null,
-      "red_flags": [
-        "thin liquidity ($29,948)",
-        "3 tracked wallet(s) already selling"
-      ],
-      "dexscreener": "https://dexscreener.com/solana/5pazaegk9gm9pzhckxmrc8oexavj3hgpocl9o46r6hdt",
-      "bubblemaps": "https://app.bubblemaps.io/sol/token/5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump"
-    },
     {
       "mint": "FgjohwWmi6884vRkefupLFr4UJ8zMsJMaZHz747apump",
       "symbol": "SI",
@@ -35,24 +10,49 @@
       "wallets": 2,
       "core_wallets": 2,
       "score": 4,
-      "smart_buy_usd": 481.91,
+      "smart_buy_usd": 481.17,
       "first_buy": "2026-12-06T08:43:49+00:00",
-      "avg_entry_usd": 6.020544962300488e-05,
-      "price_usd": 7.141e-05,
-      "change_since_entry_pct": 18.6,
-      "liquidity_usd": 19992.61,
-      "market_cap": 71263,
-      "pair_age_h": 0.5,
-      "volume_24h": 210286.41,
-      "change_1h": 90.99,
+      "avg_entry_usd": 6.011354849569704e-05,
+      "price_usd": 9.015e-05,
+      "change_since_entry_pct": 50.0,
+      "liquidity_usd": 22941,
+      "market_cap": 89963,
+      "pair_age_h": 0.8,
+      "volume_24h": 259070.35,
+      "change_1h": 141,
       "top10_pct": null,
       "red_flags": [
-        "thin liquidity ($19,993)",
+        "thin liquidity ($22,941)",
         "pair younger than 1h",
         "2 tracked wallet(s) already selling"
       ],
       "dexscreener": "https://dexscreener.com/solana/4youbjrpqj5uahrbolnyxt7puzxxoetclnbdcmf1ghvc",
       "bubblemaps": "https://app.bubblemaps.io/sol/token/FgjohwWmi6884vRkefupLFr4UJ8zMsJMaZHz747apump"
+    },
+    {
+      "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
+      "symbol": "HKR",
+      "name": "HOKORI",
+      "wallets": 2,
+      "core_wallets": 1,
+      "score": 3,
+      "smart_buy_usd": 1078.2,
+      "first_buy": "2026-12-06T05:25:40+00:00",
+      "avg_entry_usd": 0.00012316544183831645,
+      "price_usd": 0.0001713,
+      "change_since_entry_pct": 39.1,
+      "liquidity_usd": 26727.42,
+      "market_cap": 146020,
+      "pair_age_h": 710.6,
+      "volume_24h": 410464.15,
+      "change_1h": -21.01,
+      "top10_pct": null,
+      "red_flags": [
+        "thin liquidity ($26,727)",
+        "2 tracked wallet(s) already selling"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/5pazaegk9gm9pzhckxmrc8oexavj3hgpocl9o46r6hdt",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump"
     }
   ]
 }
