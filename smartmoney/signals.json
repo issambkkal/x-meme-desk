@@ -1,8 +1,33 @@
 {
-  "generated": "2026-12-06T21:32+03:00",
+  "generated": "2026-12-06T21:52+03:00",
   "window_hours": 6.0,
-  "sol_usd": 61.65,
+  "sol_usd": 61.57,
   "signals": [
+    {
+      "mint": "jp6VePbmeRvcY2NfUxGBuddidTbH8MMWvtBdo1Mstrk",
+      "symbol": "STRKMARKET",
+      "name": "Stark Markets",
+      "wallets": 2,
+      "core_wallets": 1,
+      "score": 3,
+      "smart_buy_usd": 741.52,
+      "first_buy": "2026-12-06T17:59:40+00:00",
+      "avg_entry_usd": 6.505965269732767e-05,
+      "price_usd": 5.767e-05,
+      "change_since_entry_pct": -11.4,
+      "liquidity_usd": 16437.32,
+      "market_cap": 57678,
+      "pair_age_h": 1.1,
+      "volume_24h": 274316.26,
+      "change_1h": 88.16,
+      "top10_pct": null,
+      "red_flags": [
+        "thin liquidity ($16,437)",
+        "2 tracked wallet(s) already selling"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/8lnjmyenmxm2f7nysgpk3x3igo5kjs3q5dssvgdtdlo4",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/jp6VePbmeRvcY2NfUxGBuddidTbH8MMWvtBdo1Mstrk"
+    },
     {
       "mint": "732n6hDWGz7QxHQR3ry9hWFEK3hV5s9DDneXdkUQ8YZ1",
       "symbol": "Cryptomaxxing",
@@ -10,14 +35,14 @@
       "wallets": 2,
       "core_wallets": 0,
       "score": 2,
-      "smart_buy_usd": 324.57,
+      "smart_buy_usd": 324.15,
       "first_buy": "2026-12-06T15:08:47+00:00",
-      "avg_entry_usd": 1.1196675086891593e-05,
+      "avg_entry_usd": 1.1182145743713146e-05,
       "price_usd": 3.441e-06,
-      "change_since_entry_pct": -69.3,
+      "change_since_entry_pct": -69.2,
       "liquidity_usd": 0.01,
       "market_cap": 3442,
-      "pair_age_h": 3.3,
+      "pair_age_h": 3.7,
       "volume_24h": 0.17,
       "change_1h": null,
       "top10_pct": null,
@@ -28,6 +53,32 @@
       ],
       "dexscreener": "https://dexscreener.com/solana/8m41xqq6yykd7lh3yvsgn9hm6eunls77m9dxdtmtedje",
       "bubblemaps": "https://app.bubblemaps.io/sol/token/732n6hDWGz7QxHQR3ry9hWFEK3hV5s9DDneXdkUQ8YZ1"
+    },
+    {
+      "mint": "CDPDcWa2WhkyEmF3VzNBTxxvRPWfS4GGyX4cU9sWm4xK",
+      "symbol": "STARMAN",
+      "name": "STARMAN",
+      "wallets": 2,
+      "core_wallets": 0,
+      "score": 2,
+      "smart_buy_usd": 327.69,
+      "first_buy": "2026-12-06T17:21:39+00:00",
+      "avg_entry_usd": 8.664756760174957e-06,
+      "price_usd": 8.429e-06,
+      "change_since_entry_pct": -2.7,
+      "liquidity_usd": null,
+      "market_cap": 8429.61,
+      "pair_age_h": 1.5,
+      "volume_24h": 118486.53,
+      "change_1h": 53.51,
+      "top10_pct": null,
+      "red_flags": [
+        "still on a launch bonding curve (no pool liquidity yet)",
+        "micro cap ($8,430)",
+        "1 tracked wallet(s) already selling"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/7lgm3jyhebtcvs3q4rqp6giofdsrbikskgw2n9naeyel",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/CDPDcWa2WhkyEmF3VzNBTxxvRPWfS4GGyX4cU9sWm4xK"
     }
   ]
 }
