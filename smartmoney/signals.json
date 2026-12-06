@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-06T11:10+03:00",
+  "generated": "2026-12-06T11:30+03:00",
   "window_hours": 6.0,
-  "sol_usd": 59.071,
+  "sol_usd": 59.12,
   "signals": [
     {
       "mint": "5DLMQuAJdQp4sWvPoNqNqLx8uEjWcFBaTLxLDRCBpump",
@@ -10,18 +10,19 @@
       "wallets": 3,
       "core_wallets": 2,
       "score": 5,
-      "smart_buy_usd": 1229.67,
+      "smart_buy_usd": 1230.69,
       "first_buy": "2026-12-06T03:26:57+00:00",
-      "avg_entry_usd": 0.0001132482397359806,
-      "price_usd": 0.0002181,
-      "change_since_entry_pct": 92.6,
-      "liquidity_usd": 30257.47,
-      "market_cap": 185912,
-      "pair_age_h": 709.2,
-      "volume_24h": 394073.33,
-      "change_1h": 62.41,
+      "avg_entry_usd": 0.00011334218031167871,
+      "price_usd": 0.0002067,
+      "change_since_entry_pct": 82.4,
+      "liquidity_usd": 29437.23,
+      "market_cap": 176254,
+      "pair_age_h": 709.6,
+      "volume_24h": 398352.96,
+      "change_1h": 13.79,
       "top10_pct": null,
       "red_flags": [
+        "thin liquidity ($29,437)",
         "3 tracked wallet(s) already selling"
       ],
       "dexscreener": "https://dexscreener.com/solana/5pazaegk9gm9pzhckxmrc8oexavj3hgpocl9o46r6hdt",
