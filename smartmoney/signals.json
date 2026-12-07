@@ -1,34 +1,6 @@
 {
-  "generated": "2026-12-07T10:50+03:00",
+  "generated": "2026-12-07T11:10+03:00",
   "window_hours": 6.0,
-  "sol_usd": 61.7,
-  "signals": [
-    {
-      "mint": "W4P3kqbkM3XiPjbADjqC9N2z5WJCh4dvyRB26TxETCH",
-      "symbol": "BTC",
-      "name": "Big Titty Coin",
-      "wallets": 2,
-      "core_wallets": 1,
-      "score": 3,
-      "smart_buy_usd": 383.47,
-      "first_buy": "2026-12-07T02:00:27+00:00",
-      "avg_entry_usd": 8.725299890300056e-06,
-      "price_usd": 4.038e-06,
-      "change_since_entry_pct": -53.7,
-      "liquidity_usd": 3231.36,
-      "market_cap": 4038,
-      "pair_age_h": 5.8,
-      "volume_24h": 70234.32,
-      "change_1h": 3.65,
-      "top10_pct": 88.1,
-      "red_flags": [
-        "thin liquidity ($3,231)",
-        "top-10 accounts hold 88.1% (includes pools; check on Bubblemaps)",
-        "micro cap ($4,038)",
-        "1 tracked wallet(s) already selling"
-      ],
-      "dexscreener": "https://dexscreener.com/solana/4hfmh6dcfwyxcodur6cv4yjqadbt5bxrdkdak9nuhp8z",
-      "bubblemaps": "https://app.bubblemaps.io/sol/token/W4P3kqbkM3XiPjbADjqC9N2z5WJCh4dvyRB26TxETCH"
-    }
-  ]
+  "sol_usd": 62.076,
+  "signals": []
 }
