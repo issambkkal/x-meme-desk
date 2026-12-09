@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-09T19:16+03:00",
+  "generated": "2026-12-09T19:36+03:00",
   "window_hours": 6.0,
-  "sol_usd": 62.41,
+  "sol_usd": 62.28,
   "signals": [
     {
       "mint": "7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump",
@@ -10,24 +10,50 @@
       "wallets": 4,
       "core_wallets": 1,
       "score": 5,
-      "smart_buy_usd": 1350.95,
+      "smart_buy_usd": 1348.13,
       "first_buy": "2026-12-09T15:54:26+00:00",
-      "avg_entry_usd": 1.847569910112057e-05,
-      "price_usd": 8.895e-05,
-      "change_since_entry_pct": 381.4,
-      "liquidity_usd": 20113.37,
-      "market_cap": 88828,
-      "pair_age_h": 43.7,
-      "volume_24h": 232113,
-      "change_1h": 871,
-      "top10_pct": 39.4,
+      "avg_entry_usd": 1.8437214228774063e-05,
+      "price_usd": 9.407e-05,
+      "change_since_entry_pct": 410.2,
+      "liquidity_usd": 20349.76,
+      "market_cap": 93934,
+      "pair_age_h": 44.0,
+      "volume_24h": 296583.92,
+      "change_1h": 837,
+      "top10_pct": 37.0,
       "red_flags": [
-        "thin liquidity ($20,113)",
-        "already +381.4% above smart entries (late)",
+        "thin liquidity ($20,350)",
+        "already +410.2% above smart entries (late)",
         "4 tracked wallet(s) already selling"
       ],
       "dexscreener": "https://dexscreener.com/solana/havud9hqhry3nh6f9vnfzkubmd3ogaxjig7val32waxk",
       "bubblemaps": "https://app.bubblemaps.io/sol/token/7JzJtTcUwwaWChZ1FUSGqdjKiFRnPbz8fBr5yrGSpump"
+    },
+    {
+      "mint": "Di9nv6edxX1hPfE9vuaHBVRvhJWyhn1d4ao6vNXHrU31",
+      "symbol": "Patchup",
+      "name": "Dr. Patchup",
+      "wallets": 3,
+      "core_wallets": 0,
+      "score": 3,
+      "smart_buy_usd": 1312.87,
+      "first_buy": "2026-12-09T16:31:11+00:00",
+      "avg_entry_usd": 3.9203033882552414e-05,
+      "price_usd": 8.169e-05,
+      "change_since_entry_pct": 108.4,
+      "liquidity_usd": 21184.89,
+      "market_cap": 81698,
+      "pair_age_h": 0.1,
+      "volume_24h": 328614.03,
+      "change_1h": 224,
+      "top10_pct": 29.3,
+      "red_flags": [
+        "thin liquidity ($21,185)",
+        "pair younger than 1h",
+        "already +108.4% above smart entries (late)"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/bnbgy66ufcdsl2pyttjvkwbdvr8ejdyypcutvy4e5sgm",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/Di9nv6edxX1hPfE9vuaHBVRvhJWyhn1d4ao6vNXHrU31"
     }
   ]
 }
