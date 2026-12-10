@@ -1,34 +1,6 @@
 {
-  "generated": "2026-12-10T13:48+03:00",
+  "generated": "2026-12-10T14:08+03:00",
   "window_hours": 6.0,
-  "sol_usd": 59.65,
-  "signals": [
-    {
-      "mint": "LoA2ZVdnLBpzFtNWjfaSkdWvysRFYJPSsJqodJZpump",
-      "symbol": "Qrog",
-      "name": "Quantum Frog Agent",
-      "wallets": 2,
-      "core_wallets": 0,
-      "score": 2,
-      "smart_buy_usd": 344.23,
-      "first_buy": "2026-12-10T04:59:01+00:00",
-      "avg_entry_usd": 3.991874103904295e-06,
-      "price_usd": 4.264e-06,
-      "change_since_entry_pct": 6.8,
-      "liquidity_usd": null,
-      "market_cap": 4264.19,
-      "pair_age_h": 169.3,
-      "volume_24h": 49788.44,
-      "change_1h": 3.12,
-      "top10_pct": 85.1,
-      "red_flags": [
-        "still on a launch bonding curve (no pool liquidity yet)",
-        "top-10 accounts hold 85.1% (includes pools; check on Bubblemaps)",
-        "micro cap ($4,264)",
-        "2 tracked wallet(s) already selling"
-      ],
-      "dexscreener": "https://dexscreener.com/solana/3acp18eni6dqecu9ha2tut8br9vudznv4bupvn85ofh1",
-      "bubblemaps": "https://app.bubblemaps.io/sol/token/LoA2ZVdnLBpzFtNWjfaSkdWvysRFYJPSsJqodJZpump"
-    }
-  ]
+  "sol_usd": 59.69,
+  "signals": []
 }
