@@ -1,6 +1,6 @@
-# Smart-money signals — 2026-12-11 13:30 Doha
+# Smart-money signals — 2026-12-11 13:50 Doha
 
-Window: last 6h · 129 buys and 170 sells by tracked wallets · SOL ≈ $57
+Window: last 6h · 132 buys and 143 sells by tracked wallets · SOL ≈ $57
 
 Research only, not financial advice. Convergence = 2+ tracked wallets bought the same token (core wallets count double). Always check red flags and the Bubblemaps link before anything.
 
