@@ -1,6 +1,32 @@
 {
-  "generated": "2026-12-12T01:51+03:00",
+  "generated": "2026-12-12T02:12+03:00",
   "window_hours": 6.0,
-  "sol_usd": 57.15,
-  "signals": []
+  "sol_usd": 57.25,
+  "signals": [
+    {
+      "mint": "jk1gN3Yx4LRpchpd1ntT9cjFYnZuCXvARw4MaUrroZr",
+      "symbol": "Quanticular",
+      "name": "Quanticular",
+      "wallets": 2,
+      "core_wallets": 2,
+      "score": 4,
+      "smart_buy_usd": 668.63,
+      "first_buy": "2026-12-11T19:43:40+00:00",
+      "avg_entry_usd": 0.0001495738721884364,
+      "price_usd": 0.000151,
+      "change_since_entry_pct": 1.0,
+      "liquidity_usd": 28972.4,
+      "market_cap": 151071,
+      "pair_age_h": 149.7,
+      "volume_24h": 332220.63,
+      "change_1h": 6.22,
+      "top10_pct": 36.2,
+      "red_flags": [
+        "thin liquidity ($28,972)",
+        "3 tracked wallet(s) already selling"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/hggndgjnugxtvw3t1kr1ppgqwgzxxygz2bqaydc71gwd",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/jk1gN3Yx4LRpchpd1ntT9cjFYnZuCXvARw4MaUrroZr"
+    }
+  ]
 }
