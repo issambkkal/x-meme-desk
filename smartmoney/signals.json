@@ -1,34 +1,6 @@
 {
-  "generated": "2026-12-14T14:58+03:00",
+  "generated": "2026-12-14T15:18+03:00",
   "window_hours": 6.0,
-  "sol_usd": 57.17,
-  "signals": [
-    {
-      "mint": "2LqHn7u5Jz3bdNHFCyeYwQQxCNs1BGbH9L5Jct8vpump",
-      "symbol": "INSCRIBE",
-      "name": "Inscribe.codes",
-      "wallets": 2,
-      "core_wallets": 0,
-      "score": 2,
-      "smart_buy_usd": 525.94,
-      "first_buy": "2026-12-14T06:14:45+00:00",
-      "avg_entry_usd": 9.124253390984704e-06,
-      "price_usd": 1.609e-06,
-      "change_since_entry_pct": -82.4,
-      "liquidity_usd": 1552.63,
-      "market_cap": 1610,
-      "pair_age_h": 7.5,
-      "volume_24h": 109379.22,
-      "change_1h": -1.82,
-      "top10_pct": 96.8,
-      "red_flags": [
-        "thin liquidity ($1,553)",
-        "top-10 accounts hold 96.8% (includes pools; check on Bubblemaps)",
-        "micro cap ($1,610)",
-        "2 tracked wallet(s) already selling"
-      ],
-      "dexscreener": "https://dexscreener.com/solana/c4zg4iojwqodkxuvtenqxzosjfbugw2ym3howe8o62vb",
-      "bubblemaps": "https://app.bubblemaps.io/sol/token/2LqHn7u5Jz3bdNHFCyeYwQQxCNs1BGbH9L5Jct8vpump"
-    }
-  ]
+  "sol_usd": 57.052,
+  "signals": []
 }
