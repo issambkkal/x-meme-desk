@@ -1,6 +1,91 @@
 {
-  "generated": "2026-12-14T16:59+03:00",
+  "generated": "2026-12-14T17:19+03:00",
   "window_hours": 6.0,
   "sol_usd": 57.57,
-  "signals": []
+  "signals": [
+    {
+      "mint": "7csMUEQREehFBLhmGoMw83r5quU4hBVCfoNEwkWDsnow",
+      "symbol": "Snowpool",
+      "name": "Snowpool",
+      "wallets": 3,
+      "core_wallets": 0,
+      "score": 3,
+      "smart_buy_usd": 519.35,
+      "first_buy": "2026-12-14T14:02:00+00:00",
+      "avg_entry_usd": 5.025958387017628e-06,
+      "price_usd": 1.872e-06,
+      "change_since_entry_pct": -62.8,
+      "liquidity_usd": null,
+      "market_cap": 1872.68,
+      "pair_age_h": 0.3,
+      "volume_24h": 12664.27,
+      "change_1h": 7.38,
+      "top10_pct": 100.0,
+      "red_flags": [
+        "still on a launch bonding curve (no pool liquidity yet)",
+        "pair younger than 1h",
+        "top-10 accounts hold 100.0% (includes pools; check on Bubblemaps)",
+        "micro cap ($1,873)",
+        "3 tracked wallet(s) already selling"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/dz9rqrmynvsqxldyblgpfl1uuxyhsxssfgdg6ss3j6ym",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/7csMUEQREehFBLhmGoMw83r5quU4hBVCfoNEwkWDsnow"
+    },
+    {
+      "mint": "DgwaQXWQD6CFibNTmMzhPSa2sSFpsVgf45RVH6b7SHLD",
+      "symbol": "SHIELD",
+      "name": "Shielded",
+      "wallets": 3,
+      "core_wallets": 0,
+      "score": 3,
+      "smart_buy_usd": 519.47,
+      "first_buy": "2026-12-14T14:15:04+00:00",
+      "avg_entry_usd": 6.84555705098187e-06,
+      "price_usd": 8.752e-08,
+      "change_since_entry_pct": -98.7,
+      "liquidity_usd": 64.83,
+      "market_cap": 88,
+      "pair_age_h": 0.1,
+      "volume_24h": 8599.2,
+      "change_1h": -98.77,
+      "top10_pct": 98.1,
+      "red_flags": [
+        "thin liquidity ($65)",
+        "pair younger than 1h",
+        "top-10 accounts hold 98.1% (includes pools; check on Bubblemaps)",
+        "micro cap ($88)",
+        "3 tracked wallet(s) already selling"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/4nzqyxzdfcoycyae8filmpkyzjd5ynarncpgztekgluq",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/DgwaQXWQD6CFibNTmMzhPSa2sSFpsVgf45RVH6b7SHLD"
+    },
+    {
+      "mint": "6GJcEAncyNqKkiNNdEvmc6iM6kbv42xFqu32Az1human",
+      "symbol": "HUMANS",
+      "name": "Humans",
+      "wallets": 3,
+      "core_wallets": 0,
+      "score": 3,
+      "smart_buy_usd": 404.93,
+      "first_buy": "2026-12-14T14:18:25+00:00",
+      "avg_entry_usd": 8.043218855570596e-06,
+      "price_usd": 6.889e-06,
+      "change_since_entry_pct": -14.4,
+      "liquidity_usd": 4588.55,
+      "market_cap": 6889,
+      "pair_age_h": 0.0,
+      "volume_24h": 38783.24,
+      "change_1h": -71.4,
+      "top10_pct": 72.6,
+      "red_flags": [
+        "thin liquidity ($4,589)",
+        "pair younger than 1h",
+        "top-10 accounts hold 72.6% (includes pools; check on Bubblemaps)",
+        "micro cap ($6,889)",
+        "3 tracked wallet(s) already selling"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/6jtrtxe2zbzru2hggm9y7uxqjsy8z3amcxhnsrc65xnd",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/6GJcEAncyNqKkiNNdEvmc6iM6kbv42xFqu32Az1human"
+    }
+  ]
 }
