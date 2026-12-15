@@ -1,34 +1,6 @@
 {
-  "generated": "2026-12-15T03:00+03:00",
+  "generated": "2026-12-15T03:20+03:00",
   "window_hours": 6.0,
-  "sol_usd": 55.86,
-  "signals": [
-    {
-      "mint": "BWz7FFcgWyCaDxP2J2ScghL5yESiQwzfsDhund38meme",
-      "symbol": "ONLY",
-      "name": "OnlyMeme",
-      "wallets": 3,
-      "core_wallets": 0,
-      "score": 3,
-      "smart_buy_usd": 544.33,
-      "first_buy": "2026-12-14T18:12:03+00:00",
-      "avg_entry_usd": 1.6907330792283924e-05,
-      "price_usd": 3.946e-06,
-      "change_since_entry_pct": -76.7,
-      "liquidity_usd": 7834.24,
-      "market_cap": 3947,
-      "pair_age_h": 5.8,
-      "volume_24h": 14729.5,
-      "change_1h": -2.28,
-      "top10_pct": 100.0,
-      "red_flags": [
-        "thin liquidity ($7,834)",
-        "top-10 accounts hold 100.0% (includes pools; check on Bubblemaps)",
-        "micro cap ($3,947)",
-        "2 tracked wallet(s) already selling"
-      ],
-      "dexscreener": "https://dexscreener.com/solana/6udcngerhujarbjazt7rcbaf9lqz3iyqyqcj9ckfr9uj",
-      "bubblemaps": "https://app.bubblemaps.io/sol/token/BWz7FFcgWyCaDxP2J2ScghL5yESiQwzfsDhund38meme"
-    }
-  ]
+  "sol_usd": 55.68,
+  "signals": []
 }
