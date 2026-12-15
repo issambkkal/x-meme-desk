@@ -1,6 +1,34 @@
 {
-  "generated": "2026-12-15T17:01+03:00",
+  "generated": "2026-12-15T17:21+03:00",
   "window_hours": 6.0,
-  "sol_usd": 56.22,
-  "signals": []
+  "sol_usd": 55.92,
+  "signals": [
+    {
+      "mint": "3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S",
+      "symbol": "BERD",
+      "name": "berd",
+      "wallets": 3,
+      "core_wallets": 0,
+      "score": 3,
+      "smart_buy_usd": 450.73,
+      "first_buy": "2026-12-15T14:15:58+00:00",
+      "avg_entry_usd": 5.890895845091318e-06,
+      "price_usd": 1.798e-05,
+      "change_since_entry_pct": 205.2,
+      "liquidity_usd": 8957.41,
+      "market_cap": 17988,
+      "pair_age_h": 13.4,
+      "volume_24h": 378298.86,
+      "change_1h": 295,
+      "top10_pct": 52.9,
+      "red_flags": [
+        "thin liquidity ($8,957)",
+        "top-10 accounts hold 52.9% (includes pools; check on Bubblemaps)",
+        "already +205.2% above smart entries (late)",
+        "micro cap ($17,988)"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/ftgtntx7o8hvqcpgr8hnhjt747synbzdei4p2grzdjyc",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S"
+    }
+  ]
 }
