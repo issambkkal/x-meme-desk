@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-15T18:22+03:00",
+  "generated": "2026-12-15T18:42+03:00",
   "window_hours": 6.0,
-  "sol_usd": 55.27,
+  "sol_usd": 55.33,
   "signals": [
     {
       "mint": "3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S",
@@ -10,22 +10,22 @@
       "wallets": 3,
       "core_wallets": 0,
       "score": 3,
-      "smart_buy_usd": 445.49,
+      "smart_buy_usd": 445.98,
       "first_buy": "2026-12-15T14:15:58+00:00",
-      "avg_entry_usd": 5.822421555046444e-06,
-      "price_usd": 2.513e-05,
-      "change_since_entry_pct": 331.6,
-      "liquidity_usd": 10644.28,
-      "market_cap": 25138,
-      "pair_age_h": 14.4,
-      "volume_24h": 408855.92,
-      "change_1h": 5.87,
-      "top10_pct": 51.2,
+      "avg_entry_usd": 5.828742258742893e-06,
+      "price_usd": 1.683e-05,
+      "change_since_entry_pct": 188.7,
+      "liquidity_usd": 8720.76,
+      "market_cap": 16831,
+      "pair_age_h": 14.8,
+      "volume_24h": 413782.58,
+      "change_1h": -8.95,
+      "top10_pct": 55.3,
       "red_flags": [
-        "thin liquidity ($10,644)",
-        "top-10 accounts hold 51.2% (includes pools; check on Bubblemaps)",
-        "already +331.6% above smart entries (late)",
-        "micro cap ($25,138)"
+        "thin liquidity ($8,721)",
+        "top-10 accounts hold 55.3% (includes pools; check on Bubblemaps)",
+        "already +188.7% above smart entries (late)",
+        "micro cap ($16,831)"
       ],
       "dexscreener": "https://dexscreener.com/solana/ftgtntx7o8hvqcpgr8hnhjt747synbzdei4p2grzdjyc",
       "bubblemaps": "https://app.bubblemaps.io/sol/token/3NbKpTQhGQQfX4P3xXKxt4tkc55iBR8GKLimgvFnym2S"
