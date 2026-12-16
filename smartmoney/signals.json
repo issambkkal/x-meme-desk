@@ -1,34 +1,34 @@
 {
-  "generated": "2026-12-16T03:43+03:00",
+  "generated": "2026-12-16T04:04+03:00",
   "window_hours": 6.0,
-  "sol_usd": 55.22,
+  "sol_usd": 54.96,
   "signals": [
     {
-      "mint": "F84EWTM3FP7VcgxnDxP1Ms5dtPpJunhzBfiR7CXJ23xz",
-      "symbol": "Sat",
-      "name": "The Fomocat",
+      "mint": "3VHH1zAvjLKDpZ9andwPx8Dq7xXbe8TfrfEu7ZeBpump",
+      "symbol": "OMNI",
+      "name": "Omnibus",
       "wallets": 3,
       "core_wallets": 0,
       "score": 3,
-      "smart_buy_usd": 484.33,
-      "first_buy": "2026-12-15T18:48:32+00:00",
-      "avg_entry_usd": 1.242035346544675e-05,
-      "price_usd": 1.24e-06,
-      "change_since_entry_pct": -90.0,
-      "liquidity_usd": 1229.83,
-      "market_cap": 1239,
-      "pair_age_h": 5.9,
-      "volume_24h": 76030.46,
-      "change_1h": null,
-      "top10_pct": 98.8,
+      "smart_buy_usd": 386.53,
+      "first_buy": "2026-12-16T00:52:39+00:00",
+      "avg_entry_usd": 1.7883015913417568e-05,
+      "price_usd": 3.487e-05,
+      "change_since_entry_pct": 95.0,
+      "liquidity_usd": 11012.66,
+      "market_cap": 34842,
+      "pair_age_h": 0.2,
+      "volume_24h": 109477.68,
+      "change_1h": 22.47,
+      "top10_pct": 38.3,
       "red_flags": [
-        "thin liquidity ($1,230)",
-        "top-10 accounts hold 98.8% (includes pools; check on Bubblemaps)",
-        "micro cap ($1,239)",
+        "thin liquidity ($11,013)",
+        "pair younger than 1h",
+        "micro cap ($34,842)",
         "3 tracked wallet(s) already selling"
       ],
-      "dexscreener": "https://dexscreener.com/solana/4nbrfecm6cr9nhd8gznrwzhyuejwmgppbjj3faf6aln5",
-      "bubblemaps": "https://app.bubblemaps.io/sol/token/F84EWTM3FP7VcgxnDxP1Ms5dtPpJunhzBfiR7CXJ23xz"
+      "dexscreener": "https://dexscreener.com/solana/6uipjuguprnljekyvhtwc6ofvaa18ghrmlano2avzjp1",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/3VHH1zAvjLKDpZ9andwPx8Dq7xXbe8TfrfEu7ZeBpump"
     }
   ]
 }
