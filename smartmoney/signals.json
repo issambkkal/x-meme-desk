@@ -1,35 +1,8 @@
 {
-  "generated": "2026-12-16T03:03+03:00",
+  "generated": "2026-12-16T03:23+03:00",
   "window_hours": 6.0,
-  "sol_usd": 54.74,
+  "sol_usd": 55.00033,
   "signals": [
-    {
-      "mint": "y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump",
-      "symbol": "TWOX",
-      "name": "Two Xs",
-      "wallets": 3,
-      "core_wallets": 0,
-      "score": 3,
-      "smart_buy_usd": 329.6,
-      "first_buy": "2026-12-15T18:04:32+00:00",
-      "avg_entry_usd": 1.78022605883864e-05,
-      "price_usd": 8.325e-06,
-      "change_since_entry_pct": -53.2,
-      "liquidity_usd": 4925.25,
-      "market_cap": 8325,
-      "pair_age_h": 6.0,
-      "volume_24h": 364483.3,
-      "change_1h": -9.02,
-      "top10_pct": 63.8,
-      "red_flags": [
-        "thin liquidity ($4,925)",
-        "top-10 accounts hold 63.8% (includes pools; check on Bubblemaps)",
-        "micro cap ($8,325)",
-        "3 tracked wallet(s) already selling"
-      ],
-      "dexscreener": "https://dexscreener.com/solana/2bvctubz9p4otfl45tcn3yj9tm2qcqetpkwaayybdqma",
-      "bubblemaps": "https://app.bubblemaps.io/sol/token/y85yLcKLJZZbCWbCmKTJh6AGzLkt9KNeP6xwEvQpump"
-    },
     {
       "mint": "F84EWTM3FP7VcgxnDxP1Ms5dtPpJunhzBfiR7CXJ23xz",
       "symbol": "Sat",
@@ -37,14 +10,14 @@
       "wallets": 3,
       "core_wallets": 0,
       "score": 3,
-      "smart_buy_usd": 480.12,
+      "smart_buy_usd": 482.4,
       "first_buy": "2026-12-15T18:48:32+00:00",
-      "avg_entry_usd": 1.2312389509209619e-05,
+      "avg_entry_usd": 1.2370944210724644e-05,
       "price_usd": 1.24e-06,
-      "change_since_entry_pct": -89.9,
+      "change_since_entry_pct": -90.0,
       "liquidity_usd": 1229.83,
       "market_cap": 1239,
-      "pair_age_h": 5.3,
+      "pair_age_h": 5.6,
       "volume_24h": 76030.46,
       "change_1h": 0.22,
       "top10_pct": 98.8,
@@ -56,33 +29,6 @@
       ],
       "dexscreener": "https://dexscreener.com/solana/4nbrfecm6cr9nhd8gznrwzhyuejwmgppbjj3faf6aln5",
       "bubblemaps": "https://app.bubblemaps.io/sol/token/F84EWTM3FP7VcgxnDxP1Ms5dtPpJunhzBfiR7CXJ23xz"
-    },
-    {
-      "mint": "EvBSQsb6W66pKLDxjavWLqHNjwgmPM8E2CrkZzv1pump",
-      "symbol": "WEENIEX",
-      "name": "WeenieX",
-      "wallets": 2,
-      "core_wallets": 0,
-      "score": 2,
-      "smart_buy_usd": 447.05,
-      "first_buy": "2026-12-15T18:04:31+00:00",
-      "avg_entry_usd": 1.3535073456606229e-05,
-      "price_usd": 1.249e-06,
-      "change_since_entry_pct": -90.8,
-      "liquidity_usd": 1237.48,
-      "market_cap": 1247,
-      "pair_age_h": 6.0,
-      "volume_24h": 40110.08,
-      "change_1h": null,
-      "top10_pct": 100.0,
-      "red_flags": [
-        "thin liquidity ($1,237)",
-        "top-10 accounts hold 100.0% (includes pools; check on Bubblemaps)",
-        "micro cap ($1,247)",
-        "2 tracked wallet(s) already selling"
-      ],
-      "dexscreener": "https://dexscreener.com/solana/g2grhenbukgktjrtsrcxp9ma9kuhtbik1l72u4hbycxg",
-      "bubblemaps": "https://app.bubblemaps.io/sol/token/EvBSQsb6W66pKLDxjavWLqHNjwgmPM8E2CrkZzv1pump"
     }
   ]
 }
