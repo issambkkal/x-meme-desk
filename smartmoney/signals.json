@@ -1,6 +1,34 @@
 {
-  "generated": "2026-12-17T17:47+03:00",
+  "generated": "2026-12-17T18:08+03:00",
   "window_hours": 6.0,
-  "sol_usd": 56.74,
-  "signals": []
+  "sol_usd": 57.53,
+  "signals": [
+    {
+      "mint": "FLDAPN2UUy9Tix8VwVyeYte6h9Mdx6BMuuxLnx1rpump",
+      "symbol": "fable",
+      "name": "( fable_room )",
+      "wallets": 3,
+      "core_wallets": 0,
+      "score": 3,
+      "smart_buy_usd": 518.99,
+      "first_buy": "2026-12-17T15:06:34+00:00",
+      "avg_entry_usd": 6.0591280192777085e-06,
+      "price_usd": 1.102e-05,
+      "change_since_entry_pct": 81.9,
+      "liquidity_usd": null,
+      "market_cap": 11022.13,
+      "pair_age_h": 0.2,
+      "volume_24h": 32360.52,
+      "change_1h": 405,
+      "top10_pct": 61.5,
+      "red_flags": [
+        "still on a launch bonding curve (no pool liquidity yet)",
+        "pair younger than 1h",
+        "top-10 accounts hold 61.5% (includes pools; check on Bubblemaps)",
+        "micro cap ($11,022)"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/a8fg65zfvu9nm6wujuyvve3okxaphnaky4k3isant46i",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/FLDAPN2UUy9Tix8VwVyeYte6h9Mdx6BMuuxLnx1rpump"
+    }
+  ]
 }
