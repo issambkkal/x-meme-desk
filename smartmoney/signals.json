@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-18T01:57+03:00",
+  "generated": "2026-12-18T02:07+03:00",
   "window_hours": 6.0,
-  "sol_usd": 57.36,
+  "sol_usd": 57.062,
   "signals": [
     {
       "mint": "4h1iVT9XwcprofPabBCH39JcyanKxZ3PYByifnDfpump",
@@ -10,20 +10,20 @@
       "wallets": 2,
       "core_wallets": 1,
       "score": 3,
-      "smart_buy_usd": 378.47,
+      "smart_buy_usd": 376.5,
       "first_buy": "2026-12-17T20:15:25+00:00",
-      "avg_entry_usd": 3.4253698016581254e-05,
+      "avg_entry_usd": 3.407574121726219e-05,
       "price_usd": 3.776e-05,
-      "change_since_entry_pct": 10.2,
+      "change_since_entry_pct": 10.8,
       "liquidity_usd": 9.48,
       "market_cap": 35670,
-      "pair_age_h": 2.5,
+      "pair_age_h": 2.7,
       "volume_24h": 1.88,
-      "change_1h": -42.81,
-      "top10_pct": 59.7,
+      "change_1h": -33.36,
+      "top10_pct": 52.8,
       "red_flags": [
         "thin liquidity ($9)",
-        "top-10 accounts hold 59.7% (includes pools; check on Bubblemaps)",
+        "top-10 accounts hold 52.8% (includes pools; check on Bubblemaps)",
         "micro cap ($35,670)",
         "1 tracked wallet(s) already selling"
       ],
