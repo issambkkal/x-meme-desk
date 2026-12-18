@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T12:08+03:00",
+  "generated": "2026-12-18T12:28+03:00",
   "window_hours": 6.0,
   "sol_usd": 55.29,
   "signals": [
@@ -17,13 +17,13 @@
       "change_since_entry_pct": 106.9,
       "liquidity_usd": 9.37,
       "market_cap": 6454,
-      "pair_age_h": 1.2,
+      "pair_age_h": 1.5,
       "volume_24h": null,
       "change_1h": null,
-      "top10_pct": 62.5,
+      "top10_pct": 58.3,
       "red_flags": [
         "thin liquidity ($9)",
-        "top-10 accounts hold 62.5% (includes pools; check on Bubblemaps)",
+        "top-10 accounts hold 58.3% (includes pools; check on Bubblemaps)",
         "already +106.9% above smart entries (late)",
         "micro cap ($6,454)",
         "2 tracked wallet(s) already selling"
