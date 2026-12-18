@@ -1,8 +1,60 @@
 {
-  "generated": "2026-12-19T01:09+03:00",
+  "generated": "2026-12-19T01:30+03:00",
   "window_hours": 6.0,
-  "sol_usd": 58.24,
+  "sol_usd": 57.83,
   "signals": [
+    {
+      "mint": "5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump",
+      "symbol": "vibe",
+      "name": "vibe",
+      "wallets": 3,
+      "core_wallets": 1,
+      "score": 4,
+      "smart_buy_usd": 651.38,
+      "first_buy": "2026-12-18T18:35:29+00:00",
+      "avg_entry_usd": 1.9133660138524165e-05,
+      "price_usd": 1.365e-05,
+      "change_since_entry_pct": -28.7,
+      "liquidity_usd": 6789.26,
+      "market_cap": 13624,
+      "pair_age_h": 4.1,
+      "volume_24h": 343071.79,
+      "change_1h": -43.09,
+      "top10_pct": 53.0,
+      "red_flags": [
+        "thin liquidity ($6,789)",
+        "top-10 accounts hold 53.0% (includes pools; check on Bubblemaps)",
+        "micro cap ($13,624)",
+        "3 tracked wallet(s) already selling"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/gudsw2qfwshckmpqzk9rixbn258kczxbdoemiapc4fbm",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump"
+    },
+    {
+      "mint": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
+      "symbol": "ATTENTION",
+      "name": "Attention Market",
+      "wallets": 2,
+      "core_wallets": 0,
+      "score": 2,
+      "smart_buy_usd": 352.42,
+      "first_buy": "2026-12-18T22:04:59+00:00",
+      "avg_entry_usd": 6.889154228986255e-05,
+      "price_usd": 6.477e-05,
+      "change_since_entry_pct": -6.0,
+      "liquidity_usd": 15660.59,
+      "market_cap": 64687,
+      "pair_age_h": 0.4,
+      "volume_24h": 181878.57,
+      "change_1h": 162,
+      "top10_pct": 26.6,
+      "red_flags": [
+        "thin liquidity ($15,661)",
+        "pair younger than 1h"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/75x1cqagsul7kghmhnqanccbq7ip7br7acg34djrpoca",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump"
+    },
     {
       "mint": "3vVkmzJyoSZYGzz8qSuTnV8NJbuviJwGU3SoioQwpump",
       "symbol": "AI",
@@ -10,51 +62,24 @@
       "wallets": 2,
       "core_wallets": 0,
       "score": 2,
-      "smart_buy_usd": 432.96,
+      "smart_buy_usd": 437.2,
       "first_buy": "2026-12-18T21:33:04+00:00",
-      "avg_entry_usd": 1.1598347865343174e-05,
+      "avg_entry_usd": 1.139111584929362e-05,
       "price_usd": null,
       "change_since_entry_pct": null,
       "liquidity_usd": null,
       "market_cap": null,
-      "pair_age_h": 0.9,
+      "pair_age_h": 1.2,
       "volume_24h": null,
       "change_1h": null,
-      "top10_pct": 84.4,
+      "top10_pct": 99.7,
       "red_flags": [
         "still on a launch bonding curve (no pool liquidity yet)",
-        "pair younger than 1h",
-        "top-10 accounts hold 84.4% (includes pools; check on Bubblemaps)"
+        "top-10 accounts hold 99.7% (includes pools; check on Bubblemaps)",
+        "1 tracked wallet(s) already selling"
       ],
       "dexscreener": "https://dexscreener.com/solana/bppfybracqxm4fbahmrqqzaba9cuhvnsc6pwgqbbyi2j",
       "bubblemaps": "https://app.bubblemaps.io/sol/token/3vVkmzJyoSZYGzz8qSuTnV8NJbuviJwGU3SoioQwpump"
-    },
-    {
-      "mint": "5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump",
-      "symbol": "vibe",
-      "name": "vibe",
-      "wallets": 2,
-      "core_wallets": 0,
-      "score": 2,
-      "smart_buy_usd": 481.23,
-      "first_buy": "2026-12-18T18:35:29+00:00",
-      "avg_entry_usd": 2.01763422092932e-05,
-      "price_usd": 1.604e-05,
-      "change_since_entry_pct": -20.5,
-      "liquidity_usd": 7452.11,
-      "market_cap": 16013,
-      "pair_age_h": 3.8,
-      "volume_24h": 339049.47,
-      "change_1h": -29.43,
-      "top10_pct": 53.2,
-      "red_flags": [
-        "thin liquidity ($7,452)",
-        "top-10 accounts hold 53.2% (includes pools; check on Bubblemaps)",
-        "micro cap ($16,013)",
-        "2 tracked wallet(s) already selling"
-      ],
-      "dexscreener": "https://dexscreener.com/solana/gudsw2qfwshckmpqzk9rixbn258kczxbdoemiapc4fbm",
-      "bubblemaps": "https://app.bubblemaps.io/sol/token/5yMZyuVhepaQWV7q8qezkEPm51yBdwjYgFddyb3Ypump"
     }
   ]
 }
