@@ -1,33 +1,8 @@
 {
-  "generated": "2026-12-19T06:00+03:00",
+  "generated": "2026-12-19T06:20+03:00",
   "window_hours": 6.0,
-  "sol_usd": 59.23,
+  "sol_usd": 59.43,
   "signals": [
-    {
-      "mint": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
-      "symbol": "ATTENTION",
-      "name": "Attention Market",
-      "wallets": 2,
-      "core_wallets": 0,
-      "score": 2,
-      "smart_buy_usd": 360.96,
-      "first_buy": "2026-12-18T22:04:59+00:00",
-      "avg_entry_usd": 7.055932992959638e-05,
-      "price_usd": 5.554e-05,
-      "change_since_entry_pct": -21.3,
-      "liquidity_usd": 14889.8,
-      "market_cap": 55473,
-      "pair_age_h": 4.9,
-      "volume_24h": 404792.11,
-      "change_1h": -28.25,
-      "top10_pct": 30.0,
-      "red_flags": [
-        "thin liquidity ($14,890)",
-        "2 tracked wallet(s) already selling"
-      ],
-      "dexscreener": "https://dexscreener.com/solana/75x1cqagsul7kghmhnqanccbq7ip7br7acg34djrpoca",
-      "bubblemaps": "https://app.bubblemaps.io/sol/token/AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump"
-    },
     {
       "mint": "3vVkmzJyoSZYGzz8qSuTnV8NJbuviJwGU3SoioQwpump",
       "symbol": "AI",
@@ -35,14 +10,14 @@
       "wallets": 2,
       "core_wallets": 0,
       "score": 2,
-      "smart_buy_usd": 447.78,
+      "smart_buy_usd": 449.29,
       "first_buy": "2026-12-18T21:33:04+00:00",
-      "avg_entry_usd": 1.1666882098455148e-05,
+      "avg_entry_usd": 1.1706277276906794e-05,
       "price_usd": null,
       "change_since_entry_pct": null,
       "liquidity_usd": null,
       "market_cap": null,
-      "pair_age_h": 5.7,
+      "pair_age_h": 6.1,
       "volume_24h": null,
       "change_1h": null,
       "top10_pct": 100.0,
@@ -53,6 +28,32 @@
       ],
       "dexscreener": "https://dexscreener.com/solana/bppfybracqxm4fbahmrqqzaba9cuhvnsc6pwgqbbyi2j",
       "bubblemaps": "https://app.bubblemaps.io/sol/token/3vVkmzJyoSZYGzz8qSuTnV8NJbuviJwGU3SoioQwpump"
+    },
+    {
+      "mint": "AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump",
+      "symbol": "ATTENTION",
+      "name": "Attention Market",
+      "wallets": 2,
+      "core_wallets": 0,
+      "score": 2,
+      "smart_buy_usd": 362.18,
+      "first_buy": "2026-12-18T22:04:59+00:00",
+      "avg_entry_usd": 7.079758530670122e-05,
+      "price_usd": 4.859e-05,
+      "change_since_entry_pct": -31.4,
+      "liquidity_usd": 13862.58,
+      "market_cap": 48529,
+      "pair_age_h": 5.3,
+      "volume_24h": 411227.36,
+      "change_1h": -35.25,
+      "top10_pct": 31.0,
+      "red_flags": [
+        "thin liquidity ($13,863)",
+        "micro cap ($48,529)",
+        "2 tracked wallet(s) already selling"
+      ],
+      "dexscreener": "https://dexscreener.com/solana/75x1cqagsul7kghmhnqanccbq7ip7br7acg34djrpoca",
+      "bubblemaps": "https://app.bubblemaps.io/sol/token/AuTqcAXu5C2MSpA9jHSiqe13wVXADp7uyiAh8BRspump"
     }
   ]
 }
